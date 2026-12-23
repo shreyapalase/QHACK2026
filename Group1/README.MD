@@ -240,7 +240,7 @@ It explores how quantum interference and amplitude amplification can be used to 
 - Auxiliary qubit preparation.
 - Oracle transformation.
 - Phase kickback.
-- Diffusion operator.
+- Diffusion operator. 
 - Final target-state probability.
 
 #### Files -
