@@ -3,7 +3,11 @@ Quantum Computing · Quantum Algorithms · Quantum Programming
 
 ![Competition](https://img.shields.io/badge/Competition-QHack%202026-blueviolet) ![Framework](https://img.shields.io/badge/Framework-PennyLane-orange) ![Platform](https://img.shields.io/badge/Platform-Xanadu-blue) ![Language](https://img.shields.io/badge/Language-Python-yellow) ![Domain](https://img.shields.io/badge/Domain-Quantum%20Computing-purple)
 
-![QHack 2026](assets/QHACK2026Poster.PNG)
+
+<p align="center">
+  <img src="assets/QHACK2026Poster.PNG" width="100%" alt="QHack 2026 Banner">
+</p>
+
 
 ### About QHack 2026
 
