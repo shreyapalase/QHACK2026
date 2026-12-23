@@ -5,7 +5,7 @@ Quantum Computing · Quantum Algorithms · Quantum Programming
 
 
 <p align="center">
-  <img src="assets/QHACK2026Poster.PNG" width="100%" alt="QHack 2026 Banner">
+  <img src="assets/QHACK2026Poster.PNG" width="500" alt="QHack 2026 Banner">
 </p>
 
 
