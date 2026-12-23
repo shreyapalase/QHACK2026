@@ -1,5 +1,5 @@
-QHack 2026 | Xanadu × PennyLane
-Quantum Computing · Quantum Algorithms · Quantum Programming
+# QHack 2026 | Xanadu × PennyLane
+## Quantum Computing · Quantum Algorithms · Quantum Programming
 
 ![Competition](https://img.shields.io/badge/Competition-QHack%202026-blueviolet) ![Framework](https://img.shields.io/badge/Framework-PennyLane-orange) ![Platform](https://img.shields.io/badge/Platform-Xanadu-blue) ![Language](https://img.shields.io/badge/Language-Python-yellow) ![Domain](https://img.shields.io/badge/Domain-Quantum%20Computing-purple)
 
