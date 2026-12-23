@@ -3,7 +3,9 @@ Quantum Computing · Quantum Algorithms · Quantum Programming
 
 ![Competition](https://img.shields.io/badge/Competition-QHack%202026-blueviolet) ![Framework](https://img.shields.io/badge/Framework-PennyLane-orange) ![Platform](https://img.shields.io/badge/Platform-Xanadu-blue) ![Language](https://img.shields.io/badge/Language-Python-yellow) ![Domain](https://img.shields.io/badge/Domain-Quantum%20Computing-purple)
 
-About QHack 2026
+![QHack 2026](assets/qhack-banner.png)
+
+### About QHack 2026
 
 QHack 2026 is an international quantum computing coding competition organized by Xanadu, bringing together students, developers, researchers, and quantum computing enthusiasts from around the world.
 
@@ -13,11 +15,11 @@ The 2026 edition took place from October 16–23, 2026, featuring 23 coding chal
 
 The competition focuses on developing practical knowledge of quantum computing, understanding quantum algorithms, implementing mathematical concepts through quantum circuits, and solving computational problems using hybrid quantum-classical approaches.
 
-Official Website: https://qhack.ai/
+**Official Website**: https://qhack.ai/
 
-PennyLane Documentation: https://docs.pennylane.ai/
+**PennyLane Documentation**: https://docs.pennylane.ai/
 
-Project Overview
+### Project Overview
 
 This repository documents my participation and problem-solving journey through QHack 2026.
 
@@ -33,10 +35,10 @@ Results and Analysis: Understanding the output and verifying the implementation.
 
 The objective is not just to present working code, but also to explain the mathematics and quantum computing concepts behind each solution.
 
-Competition Challenges
+### Competition Challenges
 
 The QHack 2026 coding competition consists of three groups covering different areas of quantum computing.
-
+```text
 QHack-2026/
 │
 ├── README.md
@@ -56,7 +58,7 @@ QHack-2026/
 │   ├── The-Scouting-Report/
 │   ├── A-Relay-of-Phases/
 │   ├── Nuclear-Magnetic-Resonance/
-│   └── A-Basket-of-Options/
+│   └──  A-Basket-of-Options/
 │   
 │
 ├── Group-3-Synthesis-and-Control/
@@ -67,34 +69,34 @@ QHack-2026/
 │   ├── Implementing-POVMs/
 │   └── Pulse-Optimization/
 │
-├── requirements.txt
-│
-└── 
-
-Learning Outcomes
+└── requirements.txt
+```
+### Learning Outcomes
 
 Through these challenges, this repository explores:
 
-Quantum circuit design and simulation.
-Quantum state preparation and measurement.
-Quantum algorithms and amplitude amplification.
-Variational Quantum Eigensolvers (VQE).
-Quantum Approximate Optimization Algorithm (QAOA).
-Quantum Machine Learning and quantum kernels.
-Quantum measurement and POVMs.
-Hamiltonian simulation and quantum dynamics.
-Quantum control and pulse optimization.
-Hybrid quantum-classical computation.
-References and Resources
-QHack 2026 – Official Competition
-Xanadu – Quantum Computing
-PennyLane Official Documentation
-PennyLane Codebook
-PennyLane Demos
-QHack 2026 Competition Highlights
-Acknowledgements
+- Quantum circuit design and simulation.
+- Quantum state preparation and measurement.
+- Quantum algorithms and amplitude amplification.
+- Variational Quantum Eigensolvers (VQE).
+- Quantum Approximate Optimization Algorithm (QAOA).
+- Quantum Machine Learning and quantum kernels.
+- Quantum measurement and POVMs.
+- Hamiltonian simulation and quantum dynamics.
+- Quantum control and pulse optimization.
+- Hybrid quantum-classical computation.
 
-Author & Acknowledgement
+### References and Resources
+
+- QHack 2026 – Official Competition
+- Xanadu – Quantum Computing
+- PennyLane Official Documentation
+- PennyLane Codebook
+- PennyLane Demos
+- QHack 2026 Competition Highlights
+- Acknowledgements
+
+### Author & Acknowledgement
 
 Designed, developed, and documented with curiosity, dedication, and a passion for exploring the fascinating world of Quantum Computing.
 
