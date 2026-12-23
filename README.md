@@ -1,2 +1,107 @@
-# QHACK2026
-This Repository contain problem statement of QHACK2026 challenge and My implementation with Hands-on Mathematical calculation.QHACK2026 was Global Quantum Computing Coding Compition which include Quantum Technology related coding challanges organized by Xanadu with PennyLane Platform.
+QHack 2026 | Xanadu × PennyLane
+Quantum Computing · Quantum Algorithms · Quantum Programming
+
+![Competition](https://img.shields.io/badge/Competition-QHack%202026-blueviolet) ![Framework](https://img.shields.io/badge/Framework-PennyLane-orange) ![Platform](https://img.shields.io/badge/Platform-Xanadu-blue) ![Language](https://img.shields.io/badge/Language-Python-yellow) ![Domain](https://img.shields.io/badge/Domain-Quantum%20Computing-purple)
+
+About QHack 2026
+
+QHack 2026 is an international quantum computing coding competition organized by Xanadu, bringing together students, developers, researchers, and quantum computing enthusiasts from around the world.
+
+The competition provides a hands-on environment to explore quantum computing through practical programming challenges, mathematical problem-solving, quantum algorithm development, and implementation using PennyLane, an open-source quantum programming framework developed by Xanadu.
+
+The 2026 edition took place from October 16–23, 2026, featuring 23 coding challenges distributed across three groups.
+
+The competition focuses on developing practical knowledge of quantum computing, understanding quantum algorithms, implementing mathematical concepts through quantum circuits, and solving computational problems using hybrid quantum-classical approaches.
+
+Official Website: https://qhack.ai/
+
+PennyLane Documentation: https://docs.pennylane.ai/
+
+Project Overview
+
+This repository documents my participation and problem-solving journey through QHack 2026.
+
+It provides a structured collection of the competition challenges, their problem statements, mathematical foundations, implementation approaches, and practical calculations.
+
+For every challenge, the documentation aims to cover:
+
+Problem Statement: Understanding the objective and requirements of the challenge.
+Mathematical Foundation: Explaining the underlying quantum computing concepts and mathematical principles.
+Hand Calculations: Step-by-step mathematical derivations and numerical examples.
+Implementation: Python and PennyLane-based implementation of the solution.
+Results and Analysis: Understanding the output and verifying the implementation.
+
+The objective is not just to present working code, but also to explain the mathematics and quantum computing concepts behind each solution.
+
+Competition Challenges
+
+The QHack 2026 coding competition consists of three groups covering different areas of quantum computing.
+
+QHack-2026/
+│
+├── README.md
+│
+├── Group-1-Algorithms-and-Simulation/
+│   ├── Goal-or-No-Goal/
+│   ├── Playing-Period/
+│   ├── Fermionic-VQE/
+│   ├── The-Draft-Lottery/
+│   ├── Hidden-Subgroup-Stage/
+│   ├── Diffuse-and-Conquer/
+│   └── Grovers-Little-Helper/
+│
+├── Group-2-Learning-and-Measurement/
+│   ├── Building-a-Quantum-Kernel/
+│   ├── Keep-your-Own-Score/
+│   ├── The-Scouting-Report/
+│   ├── A-Relay-of-Phases/
+│   ├── Nuclear-Magnetic-Resonance/
+│   └── A-Basket-of-Options/
+│   
+│
+├── Group-3-Synthesis-and-Control/
+│   ├── My-First-Quantum-Neural-Network/
+│   ├── Same-Kit-Different-Number/
+│   ├── Break-the-Tie/
+│   ├── The-Salary-Cap/
+│   ├── Implementing-POVMs/
+│   └── Pulse-Optimization/
+│
+├── requirements.txt
+│
+└── 
+
+Learning Outcomes
+
+Through these challenges, this repository explores:
+
+Quantum circuit design and simulation.
+Quantum state preparation and measurement.
+Quantum algorithms and amplitude amplification.
+Variational Quantum Eigensolvers (VQE).
+Quantum Approximate Optimization Algorithm (QAOA).
+Quantum Machine Learning and quantum kernels.
+Quantum measurement and POVMs.
+Hamiltonian simulation and quantum dynamics.
+Quantum control and pulse optimization.
+Hybrid quantum-classical computation.
+References and Resources
+QHack 2026 – Official Competition
+Xanadu – Quantum Computing
+PennyLane Official Documentation
+PennyLane Codebook
+PennyLane Demos
+QHack 2026 Competition Highlights
+Acknowledgements
+
+Author & Acknowledgement
+
+Designed, developed, and documented with curiosity, dedication, and a passion for exploring the fascinating world of Quantum Computing.
+
+Special thanks to Xanadu and the PennyLane team for organizing QHack 2026 and providing an incredible platform to learn, experiment, and push the boundaries of quantum computing.
+
+Created with ❤️ Quantum Computing , mathematics, quantum circuits,Quantum Algorithm.
+
+**Author**: Shreya Palase
+
+Exploring the quantum world, one challenge at a time. ⚛️
