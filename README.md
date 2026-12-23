@@ -39,6 +39,25 @@ Results and Analysis: Understanding the output and verifying the implementation.
 
 The objective is not just to present working code, but also to explain the mathematics and quantum computing concepts behind each solution.
 
+### Participant Profile
+
+I am **Shreya Palase**, a passionate learner and enthusiast in Quantum Computing, participating in QHack 2026, organized by Xanadu using the PennyLane framework.
+
+As part of this international quantum computing competition, I actively worked on solving practical quantum programming challenges, exploring quantum algorithms, understanding mathematical foundations, and implementing solutions using Python and PennyLane.
+
+**Participant Name**: Shreya Palase
+**Team Name**: QuantumSolo2026
+**Competition**: QHack 2026
+**Organized By**: Xanadu
+**Framework**: PennyLane
+**Challenges Solved**: 19/23
+**Focus Area** : Quantum Computing, Quantum Algorithms & Quantum Machine Learning
+
+#### My QHack Journey
+
+This repository represents my learning journey, problem-solving approach, mathematical derivations, hands-on calculations, and practical implementations throughout QHack 2026.Beyond solving challenges, my goal was to strengthen my understanding of quantum computing by connecting theoretical concepts with practical implementations.
+Every challenge was an opportunity to learn something new and explore the possibilities of quantum computing. 
+
 ### Competition Challenges
 
 The QHack 2026 coding competition consists of three groups covering different areas of quantum computing.
