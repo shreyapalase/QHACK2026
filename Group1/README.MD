@@ -251,13 +251,13 @@ It explores how quantum interference and amplitude amplification can be used to 
 
 ## Technologies & Tools
 
-|Technology	| Purpose |
-|--- |---|---|
-| Python	| Programming and implementation |
-| PennyLane |	Quantum circuit development and simulation |
-| NumPy	| Numerical computation and linear algebra |
-| SciPy |	Scientific computing and optimization |
-|Jupyter Notebook |	Interactive coding and hand calculations | 
+| Technology        | Purpose                                      |
+|-------------------|----------------------------------------------|
+| Python            | Programming and implementation               |
+| PennyLane         | Quantum circuit development and simulation   |
+| NumPy             | Numerical computation and linear algebra     |
+| SciPy             | Scientific computing and optimization        |
+| Jupyter Notebook  | Interactive coding and hand calculations     |
 
 ### Repository Structure
 ```text
