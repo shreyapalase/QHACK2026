@@ -9,25 +9,10 @@
 <img src="https://img.shields.io/badge/Domain-Quantum%20Computing-purple" alt="Quantum Computing">
 </p>
 
-<div style="background:#071329; color:white; padding:60px 20px; text-align:center; border-radius:15px;">
+<p align="center">
+  <img src="assets/IMG-20261226-WA0001.jpeg" width="100%" alt="QHack 2026 Banner">
+</p>
 
-<h3 style="color:#52d5ff; letter-spacing:5px;">QHACK 2026</h3>
-
-<h1 style="font-size:55px; color:white;">
-BEYOND THE<br>ALGORITHM
-</h1>
-
-<h2 style="color:#52d5ff;">ALGORITHM & SIMULATION</h2>
-
-<p>SIMULATE • COMPUTE • INNOVATE</p>
-
-<h2 style="background:#245bff; padding:15px; display:inline-block; border-radius:8px;">
-GROUP 01
-</h2>
-
-<p>THINK SMARTER. COMPUTE FASTER.</p>
-
-</div>
 ### About Group 1 – Algorithms & Simulation
 
 Algorithms & Simulation is the first group of the QHack 2026 quantum computing competition, organized by Xanadu.
