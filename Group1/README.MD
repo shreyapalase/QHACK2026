@@ -9,6 +9,170 @@
 <img src="https://img.shields.io/badge/Domain-Quantum%20Computing-purple" alt="Quantum Computing">
 </p>
 
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QHack 2026 - Group 1</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050817;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.banner {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 480px;
+    padding: 65px 35px;
+    text-align: center;
+    border: 1px solid #246cff;
+    border-radius: 20px;
+    background:
+      radial-gradient(circle at 50% 50%,
+      #152e64 0%, #09152e 45%, #050817 100%);
+    box-shadow: 0 0 35px #1264ff55;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(#397cff18 1px, transparent 1px),
+      linear-gradient(90deg, #397cff18 1px, transparent 1px);
+    background-size: 35px 35px;
+    mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    display: inline-block;
+    color: #65dfff;
+    border: 1px solid #36bfff;
+    padding: 9px 24px;
+    border-radius: 30px;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+h1 {
+    color: white;
+    font-size: clamp(42px, 8vw, 85px);
+    margin: 35px 0 10px;
+    font-weight: 900;
+    text-shadow: 0 0 25px #168cff;
+}
+
+h2 {
+    color: #62dcff;
+    font-size: clamp(20px, 4vw, 35px);
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #c5d8ff;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.formula {
+    color: #54bfff;
+    font-size: 19px;
+    margin: 35px 0;
+    line-height: 2;
+    opacity: 0.8;
+}
+
+.group {
+    display: inline-block;
+    background: linear-gradient(90deg, #1264ff, #8b42ff);
+    color: white;
+    padding: 13px 35px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    box-shadow: 0 0 25px #376dff88;
+}
+
+.footer {
+    color: #829ac5;
+    margin-top: 30px;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.orbit {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid #168cff44;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 50px #168cff22;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+    <div class="orbit"></div>
+
+    <div class="content">
+
+        <div class="tag">WELCOME TO QHACK 2026</div>
+
+        <h1>BEYOND<br>THE ALGORITHM</h1>
+
+        <h2>ALGORITHM & SIMULATION</h2>
+
+        <p class="description">
+            SIMULATE &nbsp; • &nbsp;
+            COMPUTE &nbsp; • &nbsp;
+            INNOVATE
+        </p>
+
+        <div class="formula">
+            ∑ Algorithms &nbsp; ∞ Simulation<br>
+            f(x) → Optimization → Innovation
+        </div>
+
+        <div class="group">
+            GROUP 01
+        </div>
+
+        <div class="footer">
+            THINK SMARTER. COMPUTE FASTER.
+        </div>
+
+    </div>
+</div>
+
+</body>
+
+
 ### About Group 1 – Algorithms & Simulation
 
 Algorithms & Simulation is the first group of the QHack 2026 quantum computing competition, organized by Xanadu.
