@@ -24,9 +24,9 @@ It uses Quantum Singular Value Transformation (QSVT) to process an encoded opera
 
 #### Files -
 
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
+- [View Problem Statement](./G1C6_DiffuseAndConquerMain.pdf)
+- [View Implementation](./G1S6_DiffuseandConquer.ipynb)
+- [view Hands-on Calculation](./G1C6DiffuseAndConquer.pdf)
 
 ---
 
