@@ -26,10 +26,10 @@ It explores how quantum interference and amplitude amplification can be used to 
 
 #### Files -
 
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
-
+- [View Problem Statement](./G1C1_GroversLittleHelperMain.pdf)
+- [View Implementation](./G1S7_GroversLittleHelper.ipynb)
+- [view Hands-on Calculation](./G1C6GroversLittleHelper.pdf)
+  
 ---
 
 **Author Name** : Shreya Palase
