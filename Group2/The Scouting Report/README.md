@@ -30,9 +30,9 @@ The objective is to determine the Bloch vector and calculate the purity of a qua
 - Quantum state purity calculation.
 
 ## Files
-- [View Problem Statement](./G2C3_ScountingReport.pdf)
-- [View Implementation](./G2S3_TheScountingReport.ipynb)
-- [View Hands-on Calculations](./G2C3TheSoutingReport.pdf)
+- [View Problem Statement](./G2C3_TheScoutingReport.pdf)
+- [View Implementation](./G2S3_ScoutingReport.ipynb)
+- [View Hands-on Calculations](./G2C3SoutingReport.pdf)
 
 ---
 
