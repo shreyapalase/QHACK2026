@@ -23,9 +23,9 @@ It explores how parameterized quantum circuits can be used as trainable models f
 -	Parameter optimization and gradient calculations.
 
 ## Files -
--	View Problem Statement
--	View Implementation
--	View Hands-on Calculation
+-	[View Problem Statement](./G3C5_MyFirstQuantumNeuralNetwork.pdf)
+-	[View Implementation](./G3S1_MyFirstQuantumNeuralNetwork.ipynb)
+-	[View Hands-on Calculation](./G3C1MFirstNeuralNetwork.pdf)
 
 ---
 
