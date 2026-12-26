@@ -52,23 +52,6 @@ The challenge focuses on verifying whether a quantum system is prepared in a Gre
 
 It explores how quantum correlations and measurements can be used to distinguish a genuine GHZ state from other quantum states that may produce similar computational-basis measurement statistics.
 
-### Mathematical Foundation
-- GHZ state preparation.
-- Quantum superposition and entanglement.
-- Pauli operators and measurement bases.
-- Quantum correlations and expectation values.
-- Hand Calculations
-- GHZ state construction.
-- Quantum state representation.
-- Measurement probability calculations.
-- Correlation and expectation value calculations.
-
-#### Files -
-
-- [View Problem Statement](./G1C1GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
-
 
 ## 02. Playing Period
 
@@ -80,25 +63,6 @@ The challenge involves implementing the Quantum Fourier Transform from scratch u
 
 The QFT transforms quantum states into the Fourier basis and is an important building block of quantum algorithms such as quantum phase estimation.
 
-### Mathematical Foundation
-- Discrete Fourier Transform.
-- Quantum Fourier Transform.
-- Hadamard gates.
-- Controlled phase-rotation gates.
-- Quantum circuit decomposition.
-- Hand Calculations
-- QFT mathematical formulation.
-- Transformation of computational basis states.
-- Phase rotation calculations.
-- Step-by-step quantum state evolution.
-
-#### Files -
-
-- [View Problem Statement](./G1C2_PlayingPeriod.pdf)
-- [View Implememtation](./G1S2_PlayingPeriod.ipynb)
-- [view Hands-on Calculation](./G1C2PlayingPeriod.pdf)
-
-
 ## 03. Fermionic VQE
 
 <text>**Topic** : Variational Quantum Eigensolver for Fermionic Systems</text>
@@ -108,26 +72,6 @@ The QFT transforms quantum states into the Fourier basis and is an important bui
 This challenge explores the application of the Variational Quantum Eigensolver (VQE) to fermionic quantum systems.
 
 The objective is to estimate the ground-state energy of a fermionic Hamiltonian through a hybrid quantum-classical optimization process.
-
-#### Mathematical Foundation
-- Fermionic creation and annihilation operators.
-- Canonical anticommutation relations.
-- Jordan–Wigner transformation.
-- Hamiltonian representation.
-- Variational Quantum Eigensolver.
-- Classical optimization.
-- Hand Calculations
-- Fermionic operator algebra.
-- Fermionic-to-qubit mapping.
-- Hamiltonian construction.
-- Expectation value calculations.
-- Ground-state energy estimation.
-
-#### Files -
-
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
 
 ## 04. The Draft Lottery
 
@@ -139,26 +83,6 @@ This challenge focuses on extracting the eigenvalue spectrum of a quantum system
 
 It explores how quantum phase information can be encoded, processed, and measured to identify the eigenphases associated with a unitary operator, including eigenstates with small initial overlap.
 
-### Mathematical Foundation
-- Eigenvalues and eigenvectors.
-- Unitary operators.
-- Quantum Phase Estimation.
-- Controlled unitary operations.
-- Inverse Quantum Fourier Transform.
-- Quantum measurement probabilities.
-- Hand Calculations
-- Eigenvalue and eigenphase relationships.
-- Unitary operator analysis.
-- Controlled-unitary transformations.
-- Phase register calculations.
-- Measurement probability analysis.
-
-#### Files -
-
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
-
 ## 05. The Hidden Subgroup Stage
 
 <text>**Topic** : Hidden Subgroup Problem and Symmetry Detection</text>
@@ -168,24 +92,6 @@ It explores how quantum phase information can be encoded, processed, and measure
 This challenge investigates the relationship between mathematical symmetry and quantum computational methods.
 
 The objective is to determine whether a given dataset satisfies a specified symmetry associated with a hidden subgroup.
-
-### Mathematical Foundation
-- Group theory.
-- Subgroups and group operations.
-- Symmetry properties.
-- Hidden Subgroup Problem.
-- Quantum state representations.
-- Hand Calculations
-- Group and subgroup identification.
-- Mathematical symmetry conditions.
-- Dataset transformation analysis.
-- Verification of subgroup-related properties.
-
-#### Files -
-
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
 
 ## 06. Diffuse and Conquer
 
@@ -197,25 +103,6 @@ This challenge explores solving a diffusion differential equation using quantum 
 
 It uses Quantum Singular Value Transformation (QSVT) to process an encoded operator and approximate the required mathematical transformation associated with the diffusion problem.
 
-### Mathematical Foundation
-- Diffusion differential equations.
-- Linear algebra and matrix representations.
-- Singular Value Decomposition.
-- Quantum Singular Value Transformation.
-- Polynomial transformations.
-- Quantum circuit implementation.
-- Hand Calculations
-- Diffusion equation formulation.
-- Matrix representation of the system.
-- Singular value calculations.
-- Polynomial approximation.
-- Transformation and numerical analysis.
-
-#### Files -
-
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
 
 ## 07. Grover's Little Helper
 
@@ -226,28 +113,6 @@ It uses Quantum Singular Value Transformation (QSVT) to process an encoded opera
 This challenge focuses on implementing Grover's quantum search algorithm using an auxiliary qubit.
 
 It explores how quantum interference and amplitude amplification can be used to identify a target state, with the challenge specifically requiring a single-shot search implementation.
-
-### Mathematical Foundation
-- Quantum superposition.
-- Grover oracle.
-- Auxiliary qubit.
-- Phase kickback.
-- Amplitude amplification.
-- Diffusion operator.
-- Quantum measurement.
-- Hand Calculations
-- Initial uniform superposition.
-- Auxiliary qubit preparation.
-- Oracle transformation.
-- Phase kickback.
-- Diffusion operator. 
-- Final target-state probability.
-
-#### Files -
-
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
 
 ## Technologies & Tools
 
@@ -267,46 +132,40 @@ Group-1-Algorithms-and-Simulation/
 ├── README.md
 │
 ├── 01-Goal-or-No-Goal/
-│   ├── Problem-Statement.md
-│   ├── Implementation.ipynb
-│   ├── Calculations.md
-│   └── Results/
+│   ├── G1C1_GoalOrNoGoal.pdf
+│   ├── GoalOrNoGoal.ipynb
+│   └── G1C1GoalOrNoGoal.pdf
 │
 ├── 02-Playing-Period/
-│   ├── Problem-Statement.md
-│   ├── Implementation.ipynb
-│   ├── Calculations.md
-│   └── Results/
+│   ├── G1C2_PlayingPeriod.pdf
+│   ├── G2S2_PlayingPeriod.ipynb
+│   └── G2C2PlayingPeriod.pdf
 │
 ├── 03-Fermionic-VQE/
-│   ├── Problem-Statement.md
-│   ├── Implementation.ipynb
-│   ├── Calculations.md
-│   └── Results/
+│   ├── G1C3_FermionicVQEMain.pdf
+│   ├── G1S5_FermionicVQE.ipynb
+│   └── G1C7FermionicVQC.pdf
 │
 ├── 04-The-Draft-Lottery/
-│   ├── Problem-Statement.md
-│   ├── Implementation.ipynb
-│   ├── Calculations.md
-│   └── Results/
+│   ├── G1C4_TheDraftLotteryMain.pdf
+│   ├── G1S3_ADraftLottery.ipynb
+│   └── G1C3ADraftLottery.pdf
 │
 ├── 05-The-Hidden-Subgroup-Stage/
-│   ├── Problem-Statement.md
-│   ├── Implementation.ipynb
-│   ├── Calculations.md
-│   └── Results/
+│   ├── G1C5_The HiddenSubgroupStage.pdf
+│   ├── G1S4_TheHiddenSubgroupStage.ipynb
+│   └── G1C4HiddenSubgroupStage.pdf
 │
 ├── 06-Diffuse-and-Conquer/
-│   ├── Problem-Statement.md
-│   ├── Implementation.ipynb
-│   ├── Calculations.md
-│   └── Results/
+│   ├── G1C6_DiffuseAndConquerMain.pdf
+│   ├── G1S6_DiffuseandConquer.ipynb
+│   └── G1C6DiffuseAndConquer.pdf
 │
 └── 07-Grovers-Little-Helper/
-    ├── Problem-Statement.md
-    ├── Implementation.ipynb
-    ├── Calculations.md
-    └── Results/
+    ├── G1C1_GroversLittleHelperMain.md
+    ├── G1S7_GroversLittleHelper.ipynb
+    └── G1C6GroversLittleHelper.pdf
+  
 ```
 ## Key Learning Outcomes
 
