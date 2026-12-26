@@ -141,46 +141,35 @@ Group-2-Learning-and-Measurement/
 ├── README.md
 │
 ├── 01-Building-a-Quantum-Kernel/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+│   ├── G2C1_BuildingAQuantumKernel.pdf
+│   ├── G2S1_BuildingAQuantumKernel.ipynb
+│   └──  G2C1BuildingQuantumKernel.pdf
 │
 ├── 02-Keep-Your-Own-Score/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+│   ├── G2C6_KeepYourOwnCircuitMain.pdf
+│   ├── G2S2_KeepYourOwnScore.ipynb
+│   └── G2C6KeepYourOwnCode.pdf
 │
 ├── 03-The-Scouting-Report/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+│   ├── G2C2_TheScoutingReport.pdf
+│   ├── G2S3_ScoutingReport.ipynb
+│   └──  G2C2ScoutingReport.pdf
 │
 ├── 04-A-Relay-of-Phases/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+│   ├── G2C3_ARelayOnPhases.pdf
+│   ├── G2S4_ARelayofPhases.ipynb
+│   └──G2C3RelayOnPhases.pdf
 │
 ├── 05-Nuclear-Magnetic-Resonance/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+│   ├── G2C4_NuclearMagneticResonance.pdf
+│   ├── G2S5_ANuclearMagneticResonance.ipynb
+│   └── G2C4NuclearMagneticResonance.pdf
 │
-├── 06-A-Basket-of-Options/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
-│
-└── 07-Approximation-Ratio-for-QAOA/
-    ├── Problem-Statement.pdf
-    ├── Implementation.ipynb
-    ├── Calculations.pdf
-    └── Results/
+└── 06-A-Basket-of-Options/
+   ├── G2C5_ABasketogOptions.pdf
+   ├── G2S6_ABasketofOptions.ipynb
+   └──  G2C5BasketofOptions.pdf
+
 ```
 
 ## Key Learning Outcomes
