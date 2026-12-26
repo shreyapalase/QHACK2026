@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img src="assets/QHACK2026Poster.PNG" width="500" alt="QHack 2026 Banner">
+  <img src="assets/IMG-20261226-WA0004.jpeg" width="100%" alt="QHack 2026 Banner">
 </p>
 
 
