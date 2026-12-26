@@ -31,9 +31,9 @@ The objective is to process measurement results and calculate the corresponding 
 
 ## Files
 
-- [View Problem Statement](./G2C2_KeepYourOwnScore.pdf)
+- [View Problem Statement](./G2C6_KeepYourOwnCircuitMain.pdf)
 - [View Implementation](./G2S2_KeepYourOwnScore.ipynb)
-- [View Hands-on Calculations](./G2C2KeepYourOwnScore.pdf)
+- [View Hands-on Calculations](./G2C6keepYourOwnCode.pdf)
 
 ---
 
