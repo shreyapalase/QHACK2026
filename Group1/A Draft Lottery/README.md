@@ -24,9 +24,9 @@ It explores how quantum phase information can be encoded, processed, and measure
 
 #### Files -
 
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
+- [View Problem Statement](./G1C4_TheDraftLotteryMain.pdf)
+- [View Implememtation](./G2S3_ADraftLottery.ipynb)
+- [view Hands-on Calculation](./G1C3ADraftLottery.pdf)
 
 ---
 
