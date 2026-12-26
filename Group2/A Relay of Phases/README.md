@@ -30,9 +30,9 @@ The challenge focuses on understanding phase operations, quantum circuit constru
 - Circuit transformation and optimization.
 
 ## Files
-- [View Problem Statement](./G2C3_ARelayOfPhases.pdf)
-- [View Implementation](./G2S3_ARelayOfPhases.ipynb)
-- [View Hands-on Calculations](./G2C3ARelayOfPhases.pdf)
+- [View Problem Statement](./G2C3_ARelayOnPhases.pdf)
+- [View Implementation](./G2S4_ARelayOfPhases.ipynb)
+- [View Hands-on Calculations](./G2C3RealyOnPhases.pdf)
 
 ---
 
