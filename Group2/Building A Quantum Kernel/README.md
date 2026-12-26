@@ -30,8 +30,8 @@ The objective is to evaluate pairwise quantum kernel values and construct a kern
 
 ### Files
 - [View Problem Statement](./G2C1_BuildingAQuantumKernel.pdf)
-- [View Implementation](./G2S1.ipynb)
-- [View Hands-on Calculations](./G2C1BuildingAQuantumKernel.pdf)
+- [View Implementation](./G2S1_BuildingAQuantumKernel.ipynb)
+- [View Hands-on Calculations](./G2C1BuildingQuantumKernel.pdf)
 
 ---
 
