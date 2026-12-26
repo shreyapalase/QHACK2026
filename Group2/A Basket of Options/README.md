@@ -33,9 +33,9 @@ The challenge connects financial mathematics, probability theory, and quantum al
 
 ## Files
 
-- [View Problem Statement](./G2C6_ABasketOfOptions.pdf)
+- [View Problem Statement](./G2C5_ABasketOfOptions.pdf)
 - [View Implementation](./G2C6_ABasketOfOptions.ipynb)
-- [View Hands-on Calculations](./G2C6ABasketOfOptions.pdf)
+- [View Hands-on Calculations](./G2C5BasketOfOptions.pdf)
 
 ---
 
