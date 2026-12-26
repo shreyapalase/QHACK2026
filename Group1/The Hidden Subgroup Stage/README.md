@@ -22,9 +22,10 @@ The objective is to determine whether a given dataset satisfies a specified symm
 
 #### Files -
 
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
+- [View Problem Statement](./G1C5_TheHiddenSubgroupStageMain.pdf)
+- [View Implementation](./G1S4_TheHiddenSubgroupStage.ipynb)
+- [view Hands-on Calculation](./G1C4HiddenSubgroupStage.pdf)
+
 
   ---
 
