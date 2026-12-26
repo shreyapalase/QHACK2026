@@ -175,58 +175,35 @@ Group-3-Synthesis-and-Control/
 ├── README.md
 │
 ├── 01-My-First-Quantum-Neural-Network/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+│   ├── G3C5_MyFirstQuantumNeuralNetwork.pdf
+│   ├── G3S1_MyFirstQuantumNeuralNetwork.ipynb
+│   └── G3C1MyFirstNeuralNetwork.pdf
 │
-├── 02-Personal-Best-Bronze/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+├── 02-Same-Kit-Different-Number/
+│   ├── G2C6_SameKitDifferentNumber.pdf
+│   ├── G3S2_SameKitDifferentNumber.ipynb
+│   └──  G3C2SameKitDifferentNumber.pdf
 │
-├── 03-Same-Kit-Different-Number/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+├── 03-Break-the-Tie/
+│   ├── G3C3_BreakTheCircuit.pdf
+│   ├── G3S5_BreakTheTieMain.ipynb
+│   └── G3C6BreakTheTie.pdf
 │
-├── 04-Break-the-Tie/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+├── 04-The-Salary-Cap/
+│   ├── G3C2_TheSalalryCap.pdf
+│   ├── G3S3_TheSalaryCap.ipynb
+│   └──  G3C4TheSalaryCap.pdf
 │
-├── 05-Personal-Best-Silver/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
+├── 05-Implementing-POVMs/
+│   ├── G3C4_ImplementationofPOVM.pdf
+│   ├── G3S4_ImplementingPOVM.ipynb
+│   └── 3C5ImplementingPOVM.pdf
 │
-├── 06-The-Salary-Cap/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
-│
-├── 07-Implementing-POVMs/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
-│
-├── 08-Personal-Best-Gold/
-│   ├── Problem-Statement.pdf
-│   ├── Implementation.ipynb
-│   ├── Calculations.pdf
-│   └── Results/
-│
-└── 09-Pulse-Optimization/
-    ├── Problem-Statement.pdf
-    ├── Implementation.ipynb
-    ├── Calculations.pdf
-    └── Results/
+└── 06-Pulse-Optimization/
+    ├── G3C1_PulseOptimization.pdf
+    ├── G3S6_PulseOptimizationMain.ipynb
+    └── G3C3PulseOptimization.pdf
+   
 ```
 
 ## Key Learning Outcomes
