@@ -30,9 +30,9 @@ The objective is to implement the required unitary evolution and analyze the res
 - Final state analysis.
 
 ## Files
-- [View Problem Statement](./G2C5_ANuclearMagneticResonance.pdf)
+- [View Problem Statement](./G2C4_NuclearMagneticResonance.pdf)
 - [View Implementation](./G2S5_ANuclearMagneticResonance.ipynb)
-- [View Hands-on Calculations](./G2C5NuclearMagneticResonance.pdf)
+- [View Hands-on Calculations](./G2C4NuclearMagneticResonance.pdf)
 
 ---
 
