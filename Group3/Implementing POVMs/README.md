@@ -29,9 +29,9 @@ It introduces the relationship between quantum measurement operators, completene
 -	Quantum circuit implementation of POVMs.
 
 ## Files -
--	View Problem Statement
--	View Implementation
--	View Hands-on Calculation
+-	[View Problem Statement](./G3C4_ImplementationofPOVM.pdf)
+-	[View Implementation](./G3S4_ImplementingPOVM.ipynb)
+-	[View Hands-on Calculation](./G3C5ImplementingPOVM.pdf)
 
 ---
 
