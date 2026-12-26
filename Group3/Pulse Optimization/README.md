@@ -29,9 +29,9 @@ It introduces the relationship between quantum dynamics, Hamiltonian evolution, 
 -	Analysis of optimized control parameters.
 
 ## Files -
--	View Problem Statement
--	View Implementation
--	View Hands-on Calculation
+-	[View Problem Statement](./G3C1_PulseOptimization.pdf)
+-	[View Implementation](./G3S6_PulseOptimizationMain.ipynb)
+-	[View Hands-on Calculation](./G3C3PulseOptimization.pdf)
 
 ---
 
