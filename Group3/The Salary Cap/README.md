@@ -26,9 +26,9 @@ The challenge investigates how circuit design choices influence resource require
 -	Comparison of circuit implementations.
 
 ## Files -
--	View Problem Statement
--	View Implementation
--	View Hands-on Calculation
+-	[View Problem Statement](./G3C2_TheSalaryCap.pdf)
+-	[View Implementation](./G3S3_TheSalaryCap.ipynb)
+-	[View Hands-on Calculation](./G3C4TheSalaryCap.pdf)
 
 ---
 
