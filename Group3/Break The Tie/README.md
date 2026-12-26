@@ -27,9 +27,9 @@ The challenge provides practical experience in quantum circuit design, mathemati
 
 ## Files -
 
--	View Problem Statement
--	View Implementation
--	View Hands-on Calculation
+-	[View Problem Statement](./G3C3_BreakTheCircuit.pdf)
+-	[View Implementation](./G3S5_BreakTheTieMain.ipynb)
+-	[View Hands-on Calculation](./G3C6BreakTheTie.pdf)
 
 ---
 
