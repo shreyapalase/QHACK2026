@@ -27,7 +27,7 @@ The challenge provides practical experience in analyzing quantum resource requir
 
 ## Files -
 
-- [View Problem Statement](./G3C6_SmeKitDifferentNumber.pdf)
+- [View Problem Statement](./G3C6_SameKitDifferentNumber.pdf)
 - [View Implementation](./G3S2_SameKitDifferentNumber.ipynb)
 - [View Hands-on Calculation](G2C2SameKitDiffrenetNumber.pdf)
 
