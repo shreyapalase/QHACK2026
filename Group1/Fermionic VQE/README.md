@@ -24,9 +24,9 @@ The objective is to estimate the ground-state energy of a fermionic Hamiltonian 
 
 #### Files -
 
-- [View Problem Statement](./G1C1_GoalOrNotGoal.pdf)
-- [View Implememtation](./GoalOrNoGoal.ipynb)
-- [view Hands-on Calculation](./G1C1GoalOrNoGoal.pdf)
+- [View Problem Statement](./G1C3_FermionicVQEMain.pdf)
+- [View Implememtation](./G1S5_FermionicVQE.ipynb)
+- [view Hands-on Calculation](./G1C7FermionicVQC.pdf)
 
 ---
 
