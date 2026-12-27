@@ -53,6 +53,34 @@ As part of this international quantum computing competition, I actively worked o
 - **Challenges Solved**: 19/23
 - **Focus Area** : Quantum Computing, Quantum Algorithms & Quantum Machine Learning
 
+## Participation & Competition Progress
+
+My participation in QHack 2026, organized by Xanadu, was an exciting and challenging experience that allowed me to explore the practical side of quantum computing.
+
+Throughout the competition, I dedicated my time and effort to understanding the problem statements, exploring different approaches, performing mathematical derivations, and implementing solutions using Python and PennyLane.
+
+I successfully solved **19 out of 23 challenges**, covering different areas of quantum algorithms, quantum simulation, quantum machine learning, measurement, synthesis, and quantum control.
+
+Although I aimed to solve all 23 challenges, I gave my best effort throughout the competition and treated every challenge as an opportunity to learn, experiment, and improve my problem-solving skills.
+
+I am proud of the progress I made, the concepts I explored, and the knowledge I gained during this journey. The challenges I could not complete also motivated me to explore the underlying concepts further and continue learning.
+
+#### Competition Progress Screenshot
+
+The following space is reserved for a screenshot captured during my participation in the QHack 2026 competition, highlighting my ongoing progress and challenge-solving activities. Please note that my leader-board ranking is subject to change throughout the competition.
+
+<!-- Add your competition progress screenshot below -->
+
+<p align="center">
+<img src="YOUR-IMAGE-PATH-HERE" alt="My QHack 2026 Competition Progress" width="100%"/>
+</p>
+
+<p align="center">
+<i>My QHack 2026 journey – Every challenge was a learning experience!</i>
+</p>
+
+This achievement represents my dedication, curiosity, and continuous effort to understand quantum computing beyond theoretical concepts and apply them through practical programming.
+
 #### My QHack Journey
 
 This repository represents my learning journey, problem-solving approach, mathematical derivations, hands-on calculations, and practical implementations throughout QHack 2026.Beyond solving challenges, my goal was to strengthen my understanding of quantum computing by connecting theoretical concepts with practical implementations.
