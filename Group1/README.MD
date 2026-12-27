@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/IMG-20261226-WA0001.jpeg" width="100%" >
+  <img src="https://github.com/shreyapalase/QHACK2026/blob/main/assets/IMG-20261226-WA0001.jpeg" width="100%" >
 </p>
 
 ### About Group 1 – Algorithms & Simulation
