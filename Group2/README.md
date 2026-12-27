@@ -9,6 +9,10 @@
 <img src="https://img.shields.io/badge/Domain-Quantum%20Computing-purple" alt="Quantum Computing">
 </p>
 
+<p align="center">
+  <img src="https://github.com/shreyapalase/QHACK2026/blob/main/assets/IMG-20261226-WA0002.jpeg" width="100%" >
+</p>
+
 ## About Group 2 – Learning & Measurement
 
 Learning & Measurement is the second group of the QHack 2026 quantum computing competition, organized by Xanadu.
