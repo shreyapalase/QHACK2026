@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/IMG-20261226-WA0001.jpeg" width="100%" alt="QHack 2026 Banner">
+  <img src="assets/IMG-20261226-WA0001.jpeg" width="100%" >
 </p>
 
 ### About Group 1 – Algorithms & Simulation
