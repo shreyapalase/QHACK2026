@@ -67,12 +67,12 @@ I am proud of the progress I made, the concepts I explored, and the knowledge I 
 
 #### Competition Progress Screenshot
 
-The following space is reserved for a screenshot captured during my participation in the QHack 2026 competition, highlighting my ongoing progress and challenge-solving activities. Please note that my leader-board ranking is subject to change throughout the competition.
+The following space is reserved for a screenshot captured during my participation in the QHack 2026 competition, highlighting my ongoing progress and challenge-solving activities. *Please note that my leader-board ranking is subject to change throughout the competition* .
 
 <!-- Add your competition progress screenshot below -->
 
 <p align="center">
-<img src="YOUR-IMAGE-PATH-HERE" alt="My QHack 2026 Competition Progress" width="100%"/>
+  <img src="https://github.com/shreyapalase/QHACK2026/blob/main/assets/IMG_20261227_143315.jpg" width="100%"/>
 </p>
 
 <p align="center">
